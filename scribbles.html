@@ -114,6 +114,7 @@
         .scribble-item:nth-child(6) { animation-delay: 0.3s; }
         .scribble-item:nth-child(7) { animation-delay: 0.35s; }
         .scribble-item:nth-child(8) { animation-delay: 0.4s; }
+        .scribble-item:nth-child(9) { animation-delay: 0.45s; }
 
         /* an opened card takes the full row and grows to fit */
         .scribble-item.expanded {
@@ -204,6 +205,7 @@
         }
 
         .status-dot.live { background: #3fa66b; }
+        .status-dot.dev { background: #f0a020; }
 
         .link-row {
             display: flex;
@@ -352,12 +354,23 @@
     </header>
 
     <section class="intro">
-        <h1 class="page-title"><span>Scribbles<sup>8</sup></span></h1>
+        <h1 class="page-title"><span>Scribbles<sup>9</sup></span></h1>
         <p class="page-subtitle">Every great project starts with a messy first draft</p>
     </section>
 
     <main>
         <div class="scribbles-list">
+            <div class="scribble-item">
+                <div class="scribble-header">
+                    <div class="scribble-title">SALMAL</div>
+                    <div class="scribble-desc">Ask friends: should I buy it or not?</div>
+                    <div class="meta-row">
+                        <span><span class="meta-label">Status</span><span class="status-dot dev"></span>Developing</span>
+                        <span><span class="meta-label">Platform</span>Mobile</span>
+                    </div>
+                </div>
+            </div>
+
             <div class="scribble-item expandable">
                 <div class="scribble-header">
                     <div class="scribble-title">Droptrip</div>
